@@ -1,0 +1,15 @@
+Lacak setiap nomor seri di koper Pelican Anda dan pastikan tarif harian lembur (OT) Anda akurat.
+
+KitSheet adalah konsol produksi Android tangguh yang diutamakan offline, dibuat untuk DP, 1st AC, gaffer, penata audio, dan operator pemilik AV. Berhenti membayar langganan SaaS perusahaan yang mahal hanya untuk memeriksa koper kamera Anda, menghitung lembur 1.5x/2.0x, dan mengirimkan call sheet 1 halaman yang bersih.
+
+FITUR UTAMA OFFLINE (GRATIS — TANPA LOGIN, TANPA IKLAN):
+• Pohon Koper Bersarang (Collapsible Case Tree): Atur koper Pelican dan tray busa kompartemen dengan berat (lbs), nilai penggantian ($), dan nomor seri.
+• Load-In & Wrap-Out Gesek Cepat: Gesek atau ketuk untuk memverifikasi setiap item selama load-in pukul 04.30 dan wrap-out tengah malam dengan Peringatan Redline item yang hilang.
+• Penggeser OT Interaktif 10j / 12j: Geser jam syuting dalam kelipatan 0.25j dengan pengali serikat/non-serikat 1.5x (jam 9–10) dan 2.0x (jam 11+), penalti makan, dan biaya kit perlengkapan sendiri.
+• Pemindai Seri Studio &amp; Ubin Quick Settings: Jendela bidik CameraX dengan sakelar senter studio gelap ditambah Ubin Quick Settings untuk Mode Wrap-Check.
+• Ekspor CSV Instan &amp; Bagikan Teks: Ekspor manifes perlengkapan CSV yang aman dari rumus dan call sheet teks biasa ke mana saja.
+
+peningkatan KITSHEET PRO:
+• Ekstraktor Brief Produser Gemini 2.5 Flash &amp; Audit Foto Seri Koper.
+• PDF Carnet Asuransi Perlengkapan Bermerek 1 Halaman &amp; PDF Faktur Call-Sheet Kru.
+• Cloud Sync Multi-Perangkat Login Google Opsional &amp; Pelacak Margin Sewa-Lanjutan.

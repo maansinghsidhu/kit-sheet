@@ -1,0 +1,1 @@
+Erstes KitSheet 1.0.0 Release: verschachtelter Pelican-Kofferbaum mit Swipe-Prüfungen, interaktiver 10h/12h OT-Zeitleiste, CameraX-Studioscanner, Quick-Settings Wrap-Check Kachel, Glance-Widget, Dispo-Builder und Pro PDF/Gemini/Cloud-Tools.

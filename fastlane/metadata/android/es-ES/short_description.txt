@@ -1,0 +1,1 @@
+Controla series Pelican, tarifas 10h/12h OT y hojas de rodaje sin conexión.

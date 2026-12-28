@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shortcuts xmlns:android="http://schemas.android.com/apk/res/android">
+    <shortcut
+        android:enabled="true"
+        android:icon="@drawable/ic_tile_wrap"
+        android:shortcutId="wrap_check_cases"
+        android:shortcutLongLabel="@string/shortcut_wrap_check_long"
+        android:shortcutShortLabel="@string/shortcut_wrap_check_short">
+        <intent
+            android:action="com.northfield.kitsheet.ACTION_WRAP_CHECK"
+            android:targetClass="com.northfield.kitsheet.MainActivity"
+            android:targetPackage="com.northfield.kitsheet" />
+    </shortcut>
+    <shortcut
+        android:enabled="true"
+        android:icon="@drawable/ic_tile_wrap"
+        android:shortcutId="ot_calculator"
+        android:shortcutLongLabel="@string/shortcut_ot_calc_long"
+        android:shortcutShortLabel="@string/shortcut_ot_calc_short">
+        <intent
+            android:action="com.northfield.kitsheet.ACTION_OT_CALC"
+            android:targetClass="com.northfield.kitsheet.MainActivity"
+            android:targetPackage="com.northfield.kitsheet" />
+    </shortcut>
+    <shortcut
+        android:enabled="true"
+        android:icon="@drawable/ic_tile_wrap"
+        android:shortcutId="call_sheet"
+        android:shortcutLongLabel="@string/shortcut_call_sheet_long"
+        android:shortcutShortLabel="@string/shortcut_call_sheet_short">
+        <intent
+            android:action="com.northfield.kitsheet.ACTION_CALL_SHEET"
+            android:targetClass="com.northfield.kitsheet.MainActivity"
+            android:targetPackage="com.northfield.kitsheet" />
+    </shortcut>
+</shortcuts>

@@ -1,0 +1,15 @@
+Track every serial in your Pelican cases and nail your day-rate OT.
+
+KitSheet is a rugged, offline-first Android production console built for DPs, 1st ACs, gaffers, audio mixers, and AV owner-operators. Stop paying bloated enterprise SaaS subscriptions just to check in your camera cases, calculate 1.5x/2.0x overtime, and send a clean 1-page call sheet.
+
+CORE OFFLINE FEATURES (FREE — NO LOGIN, NO ADS):
+• Collapsible Nested Case Tree: Organize Pelican cases and sub-compartment foam trays with weights (lbs), replacement values ($), and serial numbers.
+• Quick-Swipe Load-In & Wrap-Out: Swipe or tap to verify every item during 4:30 AM load-in and midnight wrap-out with missing-item Redline Alerts.
+• Interactive 10hr / 12hr OT Scrubber: Scrub shoot hours in 0.25h increments with union/non-union 1.5x (hrs 9–10) and 2.0x (hrs 11+) multipliers, meal penalties, and owned-gear kit fees.
+• Studio Serial Scanner & Quick Settings Tile: CameraX viewfinder with dark-studio torch toggle plus a Quick Settings Tile for instant Wrap-Check Mode.
+• Instant CSV & Plain-Text Share: Export formula-safe CSV gear manifests and plain-text call sheets anywhere.
+
+KITSHEET PRO UPGRADE:
+• Gemini 2.5 Flash Producer Brief Extractor & Case Photo Serial Audit.
+• Branded 1-Page Insurance Gear Carnet PDF & Crew Call-Sheet Invoice PDF.
+• Optional Google Sign-In Multi-Device Cloud Sync & Sub-Rental Margin Tracker.

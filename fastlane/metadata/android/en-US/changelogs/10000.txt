@@ -1,0 +1,1 @@
+Initial KitSheet 1.0.0 release: nested Pelican case tree with swipe load-in/wrap-out checks, interactive 10h/12h OT timeline scrubber, CameraX studio scanner, Quick Settings Wrap-Check tile, Glance home widget, call-sheet builder, and Pro PDF/Gemini/Cloud Sync tools.
