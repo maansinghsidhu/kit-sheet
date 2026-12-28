@@ -1,0 +1,15 @@
+Pelican çantalarınızdaki her seri numarasını takip edin ve günlük mesai ücretinizi kusursuz hesaplayın.
+
+KitSheet; görüntü yönetmenleri (DP), 1. asistanlar (1st AC), gaffers, ses teknisyenleri ve AV sahipleri için tasarlanmış güçlü, çevrimdışı öncelikli bir Android prodüksiyon konsoludur. Kamera çantalarınızı kontrol etmek, 1.5x/2.0x fazla mesai hesaplamak ve temiz 1 sayfalık çağrı cetveli göndermek için şişkin kurumsal bulut aboneliklerine ödeme yapmayı bırakın.
+
+TEMEL ÇEVRİMDIŞI ÖZELLİKLER (ÜCRETSİZ — GİRİŞ YOK, REKLAM YOK):
+• Katlanabilir İç İçe Çanta Ağacı: Pelican çantalarını ve köpük tepsilerini ağırlıklar (lbs), değiştirme değerleri ($) ve seri numaralarıyla düzenleyin.
+• Hızlı Kaydırma ile Yükleme &amp; Paket Çıkışı: Sabah 4:30 yükleme ve gece yarısı paket çıkışı sırasında eksik ürün Kırmızı Çizgi Uyarılarıyla her ürünü kaydırarak veya dokunarak doğrulayın.
+• İnteraktif 10s / 12s Mesai Kaydırıcısı: Sendikalı/sendikasız 1.5x (9–10. saatler) ve 2.0x (11+ saatler) çarpanları, yemek cezaları ve şahsi ekipman kit ücretleriyle çekim saatlerini 0.25 saatlik artışlarla ayarlayın.
+• Stüdyo Seri Tarayıcı &amp; Hızlı Ayarlar Kutucuğu: Karanlık stüdyo feneri geçişine sahip CameraX vizörü ve Paket Kontrol Modu için Hızlı Ayarlar Kutucuğu.
+• Anında CSV &amp; Düz Metin Paylaşımı: Formül güvenli CSV ekipman listelerini ve düz metin çağrı cetvellerini dilediğiniz yere aktarın.
+
+KITSHEET PRO YÜKSELTMESİ:
+• Gemini 2.5 Flash Yapımcı Özeti Çıkarıcı &amp; Çanta Fotoğrafı Seri Denetimi.
+• Markalı 1 Sayfalık Sigorta Ekipman Karnesi PDF'i &amp; Ekip Çağrı Cetveli Fatura PDF'i.
+• İsteğe Bağlı Google ile Oturum Açma Çok Cihazlı Bulut Eşitleme &amp; Alt Kiralama Marjı Takibi.

@@ -1,0 +1,1 @@
+İlk KitSheet 1.0.0 sürümü: kaydırmalı yükleme/paket çıkış kontrollü iç içe Pelican çanta ağacı, interaktif 10s/12s mesai zaman çizelgesi kaydırıcısı, CameraX stüdyo tarayıcısı, Hızlı Ayarlar Paket Kontrol kutucuğu, Glance ana ekran bileşeni, çağrı cetveli oluşturucu ve Pro PDF/Gemini/Bulut Eşitleme araçları.

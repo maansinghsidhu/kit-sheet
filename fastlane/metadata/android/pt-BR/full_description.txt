@@ -1,0 +1,15 @@
+Rastreie cada número de série em suas maletas Pelican e calcule suas horas extras com precisão.
+
+O KitSheet é um console de produção Android robusto e offline criado para diretores de fotografia, 1st ACs, gaffers, técnicos de som e operadores de equipamentos audiovisuais. Pare de pagar assinaturas caras de SaaS apenas para conferir suas maletas, calcular horas extras 1.5x/2.0x e enviar uma ordem de serviço impecável.
+
+RECURSOS ESSENCIAIS OFFLINE (GRÁTIS — SEM LOGIN, SEM ANÚNCIOS):
+• Árvore de Maletas Aninhadas: Organize maletas Pelican e bandejas de espuma com pesos (lbs), valores de substituição ($) e números de série.
+• Carga e Fechamento Rápido (Swipe): Deslize ou toque para verificar cada item durante a carga de madrugada e o encerramento com Alertas Redline.
+• Régua Interativa de HE 10h / 12h: Ajuste as horas em incrementos de 0.25h com multiplicadores sindicais 1.5x e 2.0x, penalidades de refeição e taxas de kit.
+• Scanner de Séries e Widget: Visualizador CameraX com lanterna de estúdio plus um Tile de Configuração Rápida para o modo Wrap-Check.
+• Exportação Instantânea CSV e Texto: Exporte manifestos compatíveis e ordens de serviço em texto plano onde quiser.
+
+ATUALIZAÇÃO KITSHEET PRO:
+• Extrator de briefs Gemini 2.5 Flash e auditoria fotográfica de séries.
+• PDF profissional de Carnet de Seguro e Ordens de Serviço com marca.
+• Sincronización Cloud opcional com Google e rastreador de sublocações.

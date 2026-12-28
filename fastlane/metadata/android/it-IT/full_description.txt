@@ -1,0 +1,15 @@
+Traccia ogni numero di serie nelle tue valigie Pelican e gestisci perfettamente gli straordinari.
+
+KitSheet è una console di produzione Android robusta e offline, creata per direttori della fotografia, assistenti operatore, gaffer, fonici e operatori AV. Evita abbonamenti SaaS aziendali costosi solo per controllare le valigie della macchina presa, calcolare straordinari 1.5x/2.0x e inviare un foglio di lavorazione pulito di una pagina.
+
+FUNZIONI OFFLINE PRINCIPALI (GRATUITE - SENZA ACCESSO, SENZA ANNUNCI):
+• Albero Valigie Annidate: Organizza valigie rigide Pelican e vassoi con pesi (lbs), valori di sostituzione ($) e numeri di serie.
+• Caricamento e Chiusura Rapidi: Scorri o tocca per verificare ogni articolo durante il carico alle 4:30 e la chiusura a mezzanotte con avvisi rossi per articoli mancanti.
+• Cursore Straordinari 10h / 12h: Controlla le ore di ripresa a intervalli di 0.25h con moltiplicatori sindacali/non sindacali 1.5x (ore 9–10) e 2.0x (ore 11+), penalità pasti e tariffe kit di proprietà.
+• Scanner Seriale Studio e Tile Impostazioni Rapide: Mirino CameraX con torcia per studio buio più un Tile di impostazioni rapide per la modalità verifica chiusura.
+• Esportazione CSV e Testo Immediata: Esporta manifesti di attrezzatura in CSV compatibile con formule e fogli di lavorazione in testo semplice ovunque.
+
+AGGIORNAMENTO KITSHEET PRO:
+• Estrattore Brief Produttore Gemini 2.5 Flash e Audit Foto Seriale Valigia.
+• PDF Carnet di Assicurazione e Fattura Foglio Lavoro brandizzati a 1 pagina.
+• Sincronizzazione Cloud Google Sign-In multi-dispositivo opzionale e tracciamento margini sub-noleggio.

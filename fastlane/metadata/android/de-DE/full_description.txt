@@ -1,0 +1,15 @@
+Verfolgen Sie jede Seriennummer in Ihren Pelican-Koffern und berechnen Sie Ihre Überstunden präzise.
+
+KitSheet ist eine robuste, offline-fähige Android-Produktionskonsole für Kameraleute, 1. ACs, Oberbeleuchter, Tonmeister und AV-Inhaber. Schluss mit teuren Enterprise-SaaS-Abos nur um Kamera-Koffer zu checken, 1.5x/2.0x Überstunden zu berechnen und ein sauberes Call Sheet zu versenden.
+
+WICHTIGE OFFLINE-FUNKTIONEN (KOSTENLOS — KEIN LOGIN, KEINE WERBUNG):
+• Verschachtelter Koffer-Baum: Organisieren Sie Pelican-Koffer und Schaumstoff-Fächer mit Gewichten (lbs), Wiederbeschaffungswerten ($) und Seriennummern.
+• Schnell-Swipe Load-In & Wrap-Out : Wischen oder tippen Sie, um jeden Artikel beim frühen Laden und nächtlichen Wrap mit Rotlinien-Warnungen zu verifizieren.
+• Interaktiver 10h / 12h OT-Schieberegler: Passen Sie Drehzeiten in 0.25h-Schritten an mit 1.5x und 2.0x Multiplikatoren, Essensstrafen und Kit-Gebühren.
+• Studio-Serienzähler & Widget : CameraX-Sucher mit Studiostorch-Umschaltung plus Quick-Settings-Tile für den Wrap-Check-Modus.
+• Sofortiger CSV- & Text-Export : Exportieren Sie formelsichere CSV-Manifeste und reine Text-Dispos überallhin.
+
+KITSHEET PRO UPGRADE:
+• Gemini 2.5 Flash Brief-Extractor & Kofferfoto-Serienaudit.
+• Markenrechtliches Versicherungscarnet-PDF & Dispo-Rechnungs-PDF.
+• Optionales Google-Login Cloud-Sync & Untermiet-Margen-Tracker.

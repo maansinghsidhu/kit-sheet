@@ -1,0 +1,1 @@
+Primeiro lançamento do KitSheet 1.0.0: árvore de maletas Pelican com verificação por deslize, controle interativo de HE de 10h/12h, scanner CameraX, tile de encerramento rápido, widget de tela, gerador de call sheets e ferramentas Pro PDF/Gemini/Cloud.

@@ -1,0 +1,1 @@
+Première version de KitSheet 1.0.0 : arborescence de valises Pelican avec vérification par glissement, curseur OT interactif 10h/12h, scanner CameraX, tuile de fermeture rapide, widget d'écran, générateur de call sheets et outils Pro PDF/Gemini/Cloud.

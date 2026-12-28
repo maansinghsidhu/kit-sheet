@@ -1,0 +1,1 @@
+Rilis awal KitSheet 1.0.0: pohon koper Pelican bersarang dengan pemeriksaan load-in/wrap-out gesek, penggeser timeline OT interaktif 10j/12j, pemindai studio CameraX, ubin Quick Settings Wrap-Check, widget beranda Glance, pembuat call-sheet, dan alat Pro PDF/Gemini/Cloud Sync.

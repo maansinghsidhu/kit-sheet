@@ -1,0 +1,1 @@
+Rilasciata la versione iniziale KitSheet 1.0.0: albero valigie Pelican con controlli di carico/chiusura rapidi, cursore timeline straordinari 10h/12h, scanner studio CameraX, tile verifica chiusura, widget home Glance, generatore foglio lavoro e strumenti Pro PDF/Gemini/Cloud Sync.
