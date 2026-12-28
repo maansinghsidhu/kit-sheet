@@ -109,7 +109,13 @@ object CsvAndJsonExportEngine {
         )
         items.forEach { item ->
             val caseName = caseMap[item.caseId]?.name ?: "Unassigned"
-            val status = if (item.wrapOutVerified) "[WRAPPED]" else if (item.loadInVerified) "[LOADED]" else "[OPEN]"
+            val status = if (item.wrapOutVerified) {
+                "[WRAPPED]"
+            } else if (item.loadInVerified) {
+                "[LOADED]"
+            } else {
+                "[OPEN]"
+            }
             sb.appendLine(
                 String.format(
                     Locale.US,

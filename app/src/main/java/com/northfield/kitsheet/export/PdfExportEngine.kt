@@ -72,7 +72,13 @@ object PdfExportEngine {
             val caseMap = cases.associateBy { it.id }
             items.take(36).forEach { item ->
                 val caseName = caseMap[item.caseId]?.name ?: "Unassigned"
-                val status = if (item.wrapOutVerified) "WRAPPED" else if (item.loadInVerified) "LOADED" else "OPEN"
+                val status = if (item.wrapOutVerified) {
+                    "WRAPPED"
+                } else if (item.loadInVerified) {
+                    "LOADED"
+                } else {
+                    "OPEN"
+                }
                 val line = String.format(
                     Locale.US,
                     "[%s] %s — %s | S/N: %s | %.1f lbs | $%.0f",

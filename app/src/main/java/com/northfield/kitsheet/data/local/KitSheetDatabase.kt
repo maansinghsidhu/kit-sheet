@@ -21,14 +21,12 @@ abstract class KitSheetDatabase : RoomDatabase() {
         @Volatile
         private var instance: KitSheetDatabase? = null
 
-        fun getInstance(context: Context): KitSheetDatabase {
-            return instance ?: synchronized(this) {
-                instance ?: Room.databaseBuilder(
-                    context.applicationContext,
-                    KitSheetDatabase::class.java,
-                    "kitsheet.db",
-                ).build().also { instance = it }
-            }
+        fun getInstance(context: Context): KitSheetDatabase = instance ?: synchronized(this) {
+            instance ?: Room.databaseBuilder(
+                context.applicationContext,
+                KitSheetDatabase::class.java,
+                "kitsheet.db",
+            ).build().also { instance = it }
         }
     }
 }
