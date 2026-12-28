@@ -1,0 +1,31 @@
+appId: com.northfield.kitsheet
+---
+- launchApp:
+    clearState: true
+- assertVisible:
+    id: "tag_app_title"
+- assertVisible:
+    id: "canvas_loadout_ot_console"
+- tapOn:
+    id: "btn_wrap_check_toggle"
+- assertVisible:
+    id: "txt_wrap_redline_alert"
+- tapOn:
+    id: "btn_verify_item_item-evf-loupe"
+- tapOn:
+    id: "btn_add_case"
+- assertVisible:
+    id: "input_case_name"
+- tapOn:
+    id: "input_case_name"
+- inputText: "B-Cam Body"
+- hideKeyboard
+- tapOn:
+    id: "btn_confirm_add_case"
+- scrollUntilVisible:
+    element: "B-Cam Body"
+    direction: DOWN
+    speed: 40
+    centerElement: true
+- assertVisible: "B-Cam Body"
+- takeScreenshot: "01-pelican-case-loadout"

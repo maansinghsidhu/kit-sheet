@@ -71,10 +71,10 @@ fun DayRateOtBottomSheet(
     onDismiss: () -> Unit,
 ) {
     val sheetState = rememberModalBottomSheetState(skipPartiallyExpanded = true)
-    var baseRateText by rememberSaveable(input.baseDayRateUsd) {
+    var baseRateText by rememberSaveable {
         mutableStateOf(String.format(Locale.US, "%.0f", input.baseDayRateUsd))
     }
-    var kitPercentText by rememberSaveable(input.kitFeePercentOfOwnedValue) {
+    var kitPercentText by rememberSaveable {
         mutableStateOf(String.format(Locale.US, "%.1f", input.kitFeePercentOfOwnedValue))
     }
 
@@ -395,6 +395,9 @@ private fun BreakdownRow(
             text = label,
             style = if (emphasized) MaterialTheme.typography.titleMedium else MaterialTheme.typography.bodyMedium,
             color = MaterialTheme.colorScheme.onSurface,
+            modifier = Modifier
+                .weight(1f)
+                .padding(end = 8.dp),
         )
         Text(
             text = String.format(Locale.US, "$%,.2f", amountUsd),

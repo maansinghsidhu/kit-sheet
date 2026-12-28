@@ -9,6 +9,7 @@ import androidx.datastore.preferences.core.edit
 import androidx.datastore.preferences.core.intPreferencesKey
 import androidx.datastore.preferences.core.stringPreferencesKey
 import androidx.datastore.preferences.preferencesDataStore
+import com.northfield.kitsheet.BuildConfig
 import com.northfield.kitsheet.domain.DayRateInput
 import com.northfield.kitsheet.domain.DayRateTier
 import kotlinx.coroutines.Dispatchers
@@ -35,7 +36,7 @@ data class KitSheetUserPrefs(
     val widgetDayTotalUsd: Double = 0.0,
 ) {
     val isPro: Boolean
-        get() = playBillingProActive || debugProPreviewEnabled
+        get() = playBillingProActive || (BuildConfig.DEBUG && debugProPreviewEnabled)
 }
 
 class KitSheetPreferences(private val context: Context) {

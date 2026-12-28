@@ -28,7 +28,9 @@ import androidx.compose.foundation.layout.navigationBarsPadding
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.layout.width
+import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.shape.RoundedCornerShape
+import androidx.compose.foundation.verticalScroll
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.filled.CameraAlt
 import androidx.compose.material.icons.filled.FlashlightOff
@@ -102,6 +104,7 @@ fun SerialScannerSheet(
             modifier = Modifier
                 .fillMaxWidth()
                 .semantics { testTagsAsResourceId = true }
+                .verticalScroll(rememberScrollState())
                 .padding(horizontal = 20.dp, vertical = 8.dp)
                 .navigationBarsPadding()
                 .testTag("sheet_serial_scanner"),
@@ -168,6 +171,7 @@ fun SerialScannerSheet(
                                             preview,
                                             capture,
                                         )
+                                        camera.cameraControl.enableTorch(torchEnabled)
                                         boundCamera = camera
                                         imageCapture = capture
                                     }.onFailure {

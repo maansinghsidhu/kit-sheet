@@ -12,6 +12,7 @@ import com.northfield.kitsheet.domain.AiScannedSerialResult
 import com.northfield.kitsheet.domain.CrewMemberCall
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.withContext
+import kotlinx.coroutines.withTimeoutOrNull
 import kotlinx.serialization.Serializable
 import kotlinx.serialization.json.Json
 import java.util.UUID
@@ -60,7 +61,10 @@ class GeminiProductionAssistant(context: Context) {
                     Brief:
                     $trimmed
                 """.trimIndent()
-                val responseText = model.generateContent(prompt).text.orEmpty()
+                val responseText = withTimeoutOrNull(4_500L) {
+                    model.generateContent(prompt).text
+                }.orEmpty()
+                if (responseText.isBlank()) error("AI response timeout")
                 val cleanJson = extractJsonObject(responseText)
                 val dto = json.decodeFromString<BriefDto>(cleanJson)
                 AiParsedBriefResult(
