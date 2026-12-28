@@ -19,6 +19,7 @@ appId: com.northfield.kitsheet
 - tapOn:
     id: "input_case_name"
 - inputText: "B-Cam Body"
+- hideKeyboard
 - tapOn:
     id: "btn_confirm_add_case"
 - scrollUntilVisible:
