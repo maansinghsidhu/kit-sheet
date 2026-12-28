@@ -4,6 +4,7 @@ import androidx.compose.ui.test.assertIsDisplayed
 import androidx.compose.ui.test.junit4.createComposeRule
 import androidx.compose.ui.test.onNodeWithTag
 import androidx.compose.ui.test.performClick
+import androidx.compose.ui.test.performScrollTo
 import com.google.common.truth.Truth.assertThat
 import com.northfield.kitsheet.data.local.SampleKitSeeder
 import com.northfield.kitsheet.domain.CaseManifestEngine
@@ -103,6 +104,6 @@ class KitSheetComposeUiTest {
 
         composeRule.onNodeWithTag("sheet_day_rate_drawer").assertIsDisplayed()
         composeRule.onNodeWithTag("txt_drawer_gross_total").assertIsDisplayed()
-        composeRule.onNodeWithTag("btn_unlock_subrental_pro").assertIsDisplayed()
+        composeRule.onNodeWithTag("btn_unlock_subrental_pro").performScrollTo().assertIsDisplayed()
     }
 }
