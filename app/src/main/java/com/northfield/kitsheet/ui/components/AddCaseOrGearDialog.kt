@@ -51,6 +51,7 @@ fun AddPelicanCaseDialog(
 
     AlertDialog(
         onDismissRequest = onDismiss,
+        modifier = Modifier.semantics { testTagsAsResourceId = true },
         title = {
             Text(
                 text = stringResource(R.string.dialog_add_case_title),
@@ -173,6 +174,7 @@ fun AddGearItemDialog(
 
     AlertDialog(
         onDismissRequest = onDismiss,
+        modifier = Modifier.semantics { testTagsAsResourceId = true },
         title = {
             Text(
                 text = stringResource(R.string.dialog_add_gear_title),

@@ -163,7 +163,7 @@ fun LoadoutAndOtConsoleCanvas(
             Text(
                 text = stringResource(R.string.redline_missing_wrap_alert, telemetry.missingAtWrapCount),
                 style = MaterialTheme.typography.labelMedium,
-                color = redColor,
+                color = MaterialTheme.colorScheme.onErrorContainer,
                 modifier = Modifier
                     .fillMaxWidth()
                     .clip(RoundedCornerShape(8.dp))

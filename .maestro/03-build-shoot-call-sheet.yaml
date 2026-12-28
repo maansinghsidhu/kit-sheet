@@ -1,0 +1,34 @@
+appId: com.northfield.kitsheet
+---
+- launchApp:
+    clearState: true
+- assertVisible:
+    id: "tag_app_title"
+- tapOn:
+    id: "btn_pro_settings"
+- assertVisible:
+    id: "sheet_pro_settings"
+- scrollUntilVisible:
+    element:
+      id: "switch_qa_pro_preview"
+    direction: DOWN
+    speed: 40
+- tapOn:
+    id: "switch_qa_pro_preview"
+- takeScreenshot: "03a-pro-paywall-settings"
+- back
+- tapOn:
+    id: "dock_call_sheet"
+- assertVisible:
+    id: "input_producer_brief"
+- tapOn:
+    id: "input_producer_brief"
+- inputText: "Night Stage Shoot 2026-12-29 at Stage 4 Call 16:00 Wrap 02:00"
+- hideKeyboard
+- tapOn:
+    id: "btn_parse_producer_brief"
+- extendedWaitUntil:
+    visible:
+      id: "txt_ai_brief_status"
+    timeout: 15000
+- takeScreenshot: "03b-call-sheet-builder"

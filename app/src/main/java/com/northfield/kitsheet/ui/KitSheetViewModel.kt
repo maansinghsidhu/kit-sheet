@@ -39,6 +39,7 @@ import kotlinx.coroutines.flow.combine
 import kotlinx.coroutines.flow.stateIn
 import kotlinx.coroutines.launch
 import kotlinx.coroutines.withContext
+import java.io.ByteArrayOutputStream
 import java.io.File
 import java.util.UUID
 
@@ -308,9 +309,27 @@ class KitSheetViewModel(application: Application) : AndroidViewModel(application
         viewModelScope.launch {
             aiBusy.value = true
             val result = geminiAssistant.extractSerialFromPhoto(bitmap, manualHint)
+            val existingCases = uiState.value.cases
+            val resolvedCaseId = if (existingCases.any { it.id == targetCaseId }) {
+                targetCaseId
+            } else if (existingCases.isNotEmpty()) {
+                existingCases.first().id
+            } else {
+                val fallbackCase = PelicanCase(
+                    id = "case-${UUID.randomUUID().toString().take(8)}",
+                    name = "A-Cam Body & AKS",
+                    caseModel = "Pelican 1510 Air",
+                    emptyCaseWeightLbs = 8.2,
+                    isExpanded = true,
+                    sortOrder = 0,
+                    updatedAtEpochMs = System.currentTimeMillis(),
+                )
+                repository.upsertCase(fallbackCase)
+                fallbackCase.id
+            }
             val newItem = GearItem(
                 id = "item-${UUID.randomUUID().toString().take(8)}",
-                caseId = targetCaseId,
+                caseId = resolvedCaseId,
                 name = result.itemName,
                 serialNumber = result.serialNumber,
                 category = result.category,
@@ -468,9 +487,19 @@ class KitSheetViewModel(application: Application) : AndroidViewModel(application
         val ctx = getApplication<Application>()
         viewModelScope.launch {
             runCatching {
+                val maxAllowedPlusOne = CsvAndJsonExportEngine.MAX_IMPORT_JSON_BYTES + 1
                 val bytes = withContext(Dispatchers.IO) {
                     ctx.contentResolver.openInputStream(uri)?.use { input ->
-                        input.readBytes()
+                        val out = ByteArrayOutputStream()
+                        val buffer = ByteArray(8192)
+                        var total = 0
+                        while (total < maxAllowedPlusOne) {
+                            val read = input.read(buffer, 0, minOf(buffer.size, maxAllowedPlusOne - total))
+                            if (read <= 0) break
+                            out.write(buffer, 0, read)
+                            total += read
+                        }
+                        out.toByteArray()
                     } ?: ByteArray(0)
                 }
                 val payload = CsvAndJsonExportEngine.decodeAndValidateBackupJson(bytes).getOrThrow()

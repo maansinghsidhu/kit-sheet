@@ -46,6 +46,7 @@ import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.semantics.semantics
 import androidx.compose.ui.semantics.testTagsAsResourceId
 import androidx.compose.ui.unit.dp
+import com.northfield.kitsheet.BuildConfig
 import com.northfield.kitsheet.R
 import com.northfield.kitsheet.data.billing.BillingPlanOffer
 import com.northfield.kitsheet.data.billing.BillingUiStatus
@@ -202,31 +203,33 @@ fun ProPaywallAndSettingsSheet(
                 Text(stringResource(R.string.cta_restore_purchases))
             }
 
-            Row(
-                modifier = Modifier
-                    .fillMaxWidth()
-                    .clip(RoundedCornerShape(12.dp))
-                    .background(MaterialTheme.colorScheme.surfaceVariant)
-                    .padding(horizontal = 12.dp, vertical = 8.dp),
-                horizontalArrangement = Arrangement.SpaceBetween,
-                verticalAlignment = Alignment.CenterVertically,
-            ) {
-                Column(modifier = Modifier.weight(1f)) {
-                    Text(
-                        text = stringResource(R.string.qa_pro_preview_title),
-                        style = MaterialTheme.typography.titleSmall,
-                    )
-                    Text(
-                        text = stringResource(R.string.qa_pro_preview_subtitle),
-                        style = MaterialTheme.typography.bodyMedium,
-                        color = MaterialTheme.colorScheme.onSurfaceVariant,
+            if (BuildConfig.DEBUG) {
+                Row(
+                    modifier = Modifier
+                        .fillMaxWidth()
+                        .clip(RoundedCornerShape(12.dp))
+                        .background(MaterialTheme.colorScheme.surfaceVariant)
+                        .padding(horizontal = 12.dp, vertical = 8.dp),
+                    horizontalArrangement = Arrangement.SpaceBetween,
+                    verticalAlignment = Alignment.CenterVertically,
+                ) {
+                    Column(modifier = Modifier.weight(1f)) {
+                        Text(
+                            text = stringResource(R.string.qa_pro_preview_title),
+                            style = MaterialTheme.typography.titleSmall,
+                        )
+                        Text(
+                            text = stringResource(R.string.qa_pro_preview_subtitle),
+                            style = MaterialTheme.typography.bodyMedium,
+                            color = MaterialTheme.colorScheme.onSurfaceVariant,
+                        )
+                    }
+                    Switch(
+                        checked = debugProPreviewEnabled,
+                        onCheckedChange = onToggleDebugProPreview,
+                        modifier = Modifier.testTag("switch_qa_pro_preview"),
                     )
                 }
-                Switch(
-                    checked = debugProPreviewEnabled,
-                    onCheckedChange = onToggleDebugProPreview,
-                    modifier = Modifier.testTag("switch_qa_pro_preview"),
-                )
             }
 
             HorizontalDivider()

@@ -1,0 +1,32 @@
+appId: com.northfield.kitsheet
+---
+- launchApp:
+    clearState: true
+- assertVisible:
+    id: "canvas_loadout_ot_console"
+- tapOn:
+    id: "chip_scrub_12h"
+- assertVisible:
+    id: "txt_scrub_hours_summary"
+- tapOn:
+    id: "pill_open_ot_drawer"
+- assertVisible:
+    id: "sheet_day_rate_drawer"
+- assertVisible:
+    id: "txt_drawer_gross_total"
+- tapOn:
+    id: "chip_tier_nonunion_8"
+- tapOn:
+    id: "btn_meal_plus"
+- scrollUntilVisible:
+    element:
+      id: "btn_apply_rate_to_call_sheet"
+    direction: DOWN
+    speed: 40
+- assertVisible:
+    id: "btn_unlock_subrental_pro"
+- takeScreenshot: "02-day-rate-ot-drawer"
+- tapOn:
+    id: "btn_apply_rate_to_call_sheet"
+- assertVisible:
+    id: "tag_app_title"
