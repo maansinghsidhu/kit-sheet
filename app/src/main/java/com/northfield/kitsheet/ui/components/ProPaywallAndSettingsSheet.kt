@@ -37,6 +37,7 @@ import androidx.compose.material3.TextButton
 import androidx.compose.material3.rememberModalBottomSheetState
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.Alignment
+import androidx.compose.ui.ExperimentalComposeUiApi
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
 import androidx.compose.ui.platform.LocalContext
@@ -52,7 +53,7 @@ import com.northfield.kitsheet.data.billing.KitSheetSkus
 import com.northfield.kitsheet.data.sync.CloudSyncStatus
 import com.northfield.kitsheet.ui.theme.TabularMetricStyle
 
-@OptIn(ExperimentalMaterial3Api::class)
+@OptIn(ExperimentalMaterial3Api::class, ExperimentalComposeUiApi::class)
 @Composable
 fun ProPaywallAndSettingsSheet(
     isPro: Boolean,

@@ -20,13 +20,11 @@ object CsvAndJsonExportEngine {
     private val formulaTriggers = charArrayOf('=', '+', '-', '@', '\t', '\r')
 
     fun escapeCsvCell(raw: String): String {
-        val neutralized = if (raw.isNotEmpty() &&
-            (raw[0] in formulaTriggers || raw.trimStart().firstOrNull() in formulaTriggers)
-        ) {
-            "'$raw"
-        } else {
-            raw
-        }
+        val trimmedFirst = raw.trimStart().firstOrNull()
+        val hasLeadingTrigger =
+            raw.isNotEmpty() &&
+                (raw[0] in formulaTriggers || (trimmedFirst != null && trimmedFirst in formulaTriggers))
+        val neutralized = if (hasLeadingTrigger) "'$raw" else raw
         val escapedQuotes = neutralized.replace("\"", "\"\"")
         return "\"$escapedQuotes\""
     }

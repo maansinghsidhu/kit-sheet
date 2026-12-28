@@ -12,11 +12,12 @@ import com.android.billingclient.api.ProductDetails
 import com.android.billingclient.api.Purchase
 import com.android.billingclient.api.PurchasesUpdatedListener
 import com.android.billingclient.api.QueryProductDetailsParams
+import com.android.billingclient.api.QueryProductDetailsResult
 import com.android.billingclient.api.QueryPurchasesParams
 import com.android.billingclient.api.acknowledgePurchase
-import com.android.billingclient.api.queryProductDetailsAsync
 import com.android.billingclient.api.queryPurchasesAsync
 import com.northfield.kitsheet.data.local.KitSheetPreferences
+import kotlin.coroutines.resume
 import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.SupervisorJob
@@ -24,6 +25,7 @@ import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.StateFlow
 import kotlinx.coroutines.flow.asStateFlow
 import kotlinx.coroutines.launch
+import kotlinx.coroutines.suspendCancellableCoroutine
 
 object KitSheetSkus {
     const val PRO_MONTHLY = "kitsheet_pro_monthly"
@@ -181,18 +183,18 @@ class BillingEntitlementRepository(
                 .setProductType(BillingClient.ProductType.INAPP)
                 .build()
         }
-        val subsResult = billingClient.queryProductDetailsAsync(
+        val subsResult = queryProductDetailsSuspending(
             QueryProductDetailsParams.newBuilder().setProductList(subsList).build(),
         )
-        val inappResult = billingClient.queryProductDetailsAsync(
+        val inappResult = queryProductDetailsSuspending(
             QueryProductDetailsParams.newBuilder().setProductList(inappList).build(),
         )
 
-        if (subsResult.billingResult.responseCode == BillingClient.BillingResponseCode.OK) {
-            subsResult.productDetailsList.orEmpty().forEach { productDetailsById[it.productId] = it }
+        if (subsResult.first.responseCode == BillingClient.BillingResponseCode.OK) {
+            subsResult.second?.productDetailsList.orEmpty().forEach { productDetailsById[it.productId] = it }
         }
-        if (inappResult.billingResult.responseCode == BillingClient.BillingResponseCode.OK) {
-            inappResult.productDetailsList.orEmpty().forEach { productDetailsById[it.productId] = it }
+        if (inappResult.first.responseCode == BillingClient.BillingResponseCode.OK) {
+            inappResult.second?.productDetailsList.orEmpty().forEach { productDetailsById[it.productId] = it }
         }
 
         val updated = listOf(
@@ -201,6 +203,16 @@ class BillingEntitlementRepository(
             buildOffer(KitSheetSkus.PRO_LIFETIME, "$69.99", isBestValue = false),
         )
         _offers.value = updated
+    }
+
+    private suspend fun queryProductDetailsSuspending(
+        params: QueryProductDetailsParams,
+    ): Pair<BillingResult, QueryProductDetailsResult?> = suspendCancellableCoroutine { cont ->
+        billingClient.queryProductDetailsAsync(params) { result, detailsResult ->
+            if (cont.isActive) {
+                cont.resume(result to detailsResult)
+            }
+        }
     }
 
     private fun buildOffer(
