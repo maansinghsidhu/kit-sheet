@@ -138,30 +138,31 @@ class KitSheetPreferences(private val context: Context) {
         }
     }
 
-    private fun mapPrefs(prefs: Preferences): KitSheetUserPrefs {
+    private fun mapPrefs(prefs: Preferences): KitSheetUserPrefs = KitSheetUserPrefs(
+        isWrapCheckMode = prefs[Keys.WRAP_CHECK_MODE] ?: false,
+        useDynamicColor = prefs[Keys.USE_DYNAMIC_COLOR] ?: false,
+        debugProPreviewEnabled = prefs[Keys.DEBUG_PRO_PREVIEW] ?: false,
+        playBillingProActive = prefs[Keys.PLAY_BILLING_PRO] ?: false,
+        activeCallSheetId = prefs[Keys.ACTIVE_CALL_SHEET_ID] ?: "callsheet-active-01",
+        dayRateInput = mapDayRateInput(prefs),
+        widgetShootTitle = prefs[Keys.WIDGET_SHOOT_TITLE] ?: "Northfield Commercial",
+        widgetVerifiedCount = prefs[Keys.WIDGET_VERIFIED_COUNT] ?: 0,
+        widgetTotalCount = prefs[Keys.WIDGET_TOTAL_COUNT] ?: 0,
+        widgetDayTotalUsd = prefs[Keys.WIDGET_DAY_TOTAL] ?: 0.0,
+    )
+
+    private fun mapDayRateInput(prefs: Preferences): DayRateInput {
         val tierName = prefs[Keys.RATE_TIER] ?: DayRateTier.UNION_10HR.name
         val tier = DayRateTier.entries.firstOrNull { it.name == tierName } ?: DayRateTier.UNION_10HR
-        val hasFlat = prefs[Keys.HAS_FLAT_KIT_FEE] ?: false
-        val flatKit = if (hasFlat) prefs[Keys.FLAT_KIT_FEE] ?: 0.0 else null
-        return KitSheetUserPrefs(
-            isWrapCheckMode = prefs[Keys.WRAP_CHECK_MODE] ?: false,
-            useDynamicColor = prefs[Keys.USE_DYNAMIC_COLOR] ?: false,
-            debugProPreviewEnabled = prefs[Keys.DEBUG_PRO_PREVIEW] ?: false,
-            playBillingProActive = prefs[Keys.PLAY_BILLING_PRO] ?: false,
-            activeCallSheetId = prefs[Keys.ACTIVE_CALL_SHEET_ID] ?: "callsheet-active-01",
-            dayRateInput = DayRateInput(
-                tier = tier,
-                baseDayRateUsd = prefs[Keys.BASE_DAY_RATE] ?: 750.0,
-                hoursWorked = prefs[Keys.HOURS_WORKED] ?: 10.0,
-                mealPenaltyCount = prefs[Keys.MEAL_PENALTY_COUNT] ?: 0,
-                mealPenaltyRateUsd = prefs[Keys.MEAL_PENALTY_RATE] ?: 45.0,
-                kitFeePercentOfOwnedValue = prefs[Keys.KIT_FEE_PERCENT] ?: 2.5,
-                flatKitFeeOverrideUsd = flatKit,
-            ),
-            widgetShootTitle = prefs[Keys.WIDGET_SHOOT_TITLE] ?: "Northfield Commercial",
-            widgetVerifiedCount = prefs[Keys.WIDGET_VERIFIED_COUNT] ?: 0,
-            widgetTotalCount = prefs[Keys.WIDGET_TOTAL_COUNT] ?: 0,
-            widgetDayTotalUsd = prefs[Keys.WIDGET_DAY_TOTAL] ?: 0.0,
+        val flatKit = if (prefs[Keys.HAS_FLAT_KIT_FEE] == true) prefs[Keys.FLAT_KIT_FEE] ?: 0.0 else null
+        return DayRateInput(
+            tier = tier,
+            baseDayRateUsd = prefs[Keys.BASE_DAY_RATE] ?: 750.0,
+            hoursWorked = prefs[Keys.HOURS_WORKED] ?: 10.0,
+            mealPenaltyCount = prefs[Keys.MEAL_PENALTY_COUNT] ?: 0,
+            mealPenaltyRateUsd = prefs[Keys.MEAL_PENALTY_RATE] ?: 45.0,
+            kitFeePercentOfOwnedValue = prefs[Keys.KIT_FEE_PERCENT] ?: 2.5,
+            flatKitFeeOverrideUsd = flatKit,
         )
     }
 }

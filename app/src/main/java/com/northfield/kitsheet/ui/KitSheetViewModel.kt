@@ -42,6 +42,11 @@ import kotlinx.coroutines.withContext
 import java.io.File
 import java.util.UUID
 
+enum class ConsoleTab {
+    CASES,
+    CALL_SHEET,
+}
+
 data class KitSheetUiState(
     val isLoading: Boolean = true,
     val phase: VerificationPhase = VerificationPhase.LOAD_IN,

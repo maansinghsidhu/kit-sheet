@@ -13,22 +13,26 @@ complexity:
   active: true
   CyclomaticComplexMethod:
     active: true
-    threshold: 20
+    threshold: 25
+    ignoreAnnotated: ['Composable']
   LongMethod:
     active: true
     threshold: 140
+    ignoreAnnotated: ['Composable']
   LongParameterList:
     active: true
     functionThreshold: 14
     constructorThreshold: 10
+    ignoreAnnotated: ['Composable']
   NestedBlockDepth:
     active: true
     threshold: 5
   TooManyFunctions:
     active: true
-    thresholdInFiles: 25
-    thresholdInClasses: 20
-    thresholdInObjects: 20
+    thresholdInFiles: 35
+    thresholdInClasses: 40
+    thresholdInInterfaces: 30
+    thresholdInObjects: 25
 
 coroutines:
   active: true

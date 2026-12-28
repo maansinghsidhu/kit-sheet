@@ -19,24 +19,29 @@ if (keystorePropertiesFile.exists()) {
 }
 
 val envKeystorePath = System.getenv("PLAY_KEYSTORE_PATH")
-val resolvedStoreFile = when {
-    !envKeystorePath.isNullOrBlank() -> file(envKeystorePath)
-    !keystoreProperties.getProperty("storeFile").isNullOrBlank() ->
-        rootProject.file(keystoreProperties.getProperty("storeFile"))
-    else -> null
-}
-val resolvedStorePassword = System.getenv("PLAY_KEYSTORE_PASSWORD")
-    ?: keystoreProperties.getProperty("storePassword")
-val resolvedKeyAlias = System.getenv("PLAY_KEY_ALIAS")
-    ?: keystoreProperties.getProperty("keyAlias")
-val resolvedKeyPassword = System.getenv("PLAY_KEY_PASSWORD")
-    ?: keystoreProperties.getProperty("keyPassword")
+val resolvedStoreFile =
+    when {
+        !envKeystorePath.isNullOrBlank() -> file(envKeystorePath)
+        !keystoreProperties.getProperty("storeFile").isNullOrBlank() ->
+            rootProject.file(keystoreProperties.getProperty("storeFile"))
+        else -> null
+    }
+val resolvedStorePassword =
+    System.getenv("PLAY_KEYSTORE_PASSWORD")
+        ?: keystoreProperties.getProperty("storePassword")
+val resolvedKeyAlias =
+    System.getenv("PLAY_KEY_ALIAS")
+        ?: keystoreProperties.getProperty("keyAlias")
+val resolvedKeyPassword =
+    System.getenv("PLAY_KEY_PASSWORD")
+        ?: keystoreProperties.getProperty("keyPassword")
 
-val hasReleaseSigning = resolvedStoreFile != null &&
-    resolvedStoreFile.exists() &&
-    !resolvedStorePassword.isNullOrBlank() &&
-    !resolvedKeyAlias.isNullOrBlank() &&
-    !resolvedKeyPassword.isNullOrBlank()
+val hasReleaseSigning =
+    resolvedStoreFile != null &&
+        resolvedStoreFile.exists() &&
+        !resolvedStorePassword.isNullOrBlank() &&
+        !resolvedKeyAlias.isNullOrBlank() &&
+        !resolvedKeyPassword.isNullOrBlank()
 
 android {
     namespace = "com.northfield.kitsheet"
@@ -80,11 +85,12 @@ android {
                 getDefaultProguardFile("proguard-android-optimize.txt"),
                 "proguard-rules.pro",
             )
-            signingConfig = if (hasReleaseSigning) {
-                signingConfigs.getByName("release")
-            } else {
-                signingConfigs.getByName("debug")
-            }
+            signingConfig =
+                if (hasReleaseSigning) {
+                    signingConfigs.getByName("release")
+                } else {
+                    signingConfigs.getByName("debug")
+                }
             ndk {
                 debugSymbolLevel = "FULL"
             }

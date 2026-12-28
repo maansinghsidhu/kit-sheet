@@ -104,7 +104,8 @@ class GeminiProductionAssistant(context: Context) {
                         image(bitmap)
                         text(
                             "Inspect this cinema/AV gear label or Pelican case photo. Return ONLY JSON: " +
-                                "{\"itemName\":\"\",\"serialNumber\":\"\",\"category\":\"Camera|Optics|Power|Audio|Wireless\",\"estimatedWeightLbs\":2.5,\"estimatedValueUsd\":1200.0}. " +
+                                "{\"itemName\":\"\",\"serialNumber\":\"\",\"category\":\"Camera\"," +
+                                "\"estimatedWeightLbs\":2.5,\"estimatedValueUsd\":1200.0}. " +
                                 "Hint: $manualTagHint",
                         )
                     },

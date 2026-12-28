@@ -77,11 +77,6 @@ import com.northfield.kitsheet.ui.theme.KitSheetTheme
 import com.northfield.kitsheet.ui.theme.TabularMetricStyle
 import java.util.Locale
 
-enum class ConsoleTab {
-    CASES,
-    CALL_SHEET,
-}
-
 @OptIn(ExperimentalLayoutApi::class)
 @Composable
 fun KitSheetApp(
